@@ -1,0 +1,7 @@
+﻿modelo,RMSE_CV,desv,ajuste
+RLM,65.964499,3.6644433,{}
+KNNR,69.097885,3.4187245,"{'n_neighbors': 35, 'weights': 'distance'}"
+DTR,65.254975,4.2472676,"{'max_depth': 7, 'min_samples_leaf': 40}"
+RFR,63.485655,3.8587901,"{'max_depth': 8, 'min_samples_leaf': 15}"
+ANNR,65.568588,4.0817252,"{'alpha': 0.1, 'hidden_layer_sizes': (24,)}"
+HGB,63.544072,3.610383,"{'learning_rate': 0.05, 'max_leaf_nodes': 15}"
